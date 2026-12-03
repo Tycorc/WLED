@@ -1,0 +1,31 @@
+3000 K, W LED as RGB: working tree (255,177,110), before (255,177,110)
+  working tree (255,0,0) -> (254,0,0,1)
+  before       (255,0,0) -> (255,0,0,0)
+  working tree (3,0,0) -> (2,0,0,1)
+  before       (3,0,0) -> (3,0,0,0)
+  working tree (2,0,0) -> (1,0,0,1)
+  before       (2,0,0) -> (2,0,0,0)
+  working tree (1,0,0) -> (0,0,0,1)
+  before       (1,0,0) -> (1,0,0,0)
+  working tree (0,255,0) -> (0,255,0,0)
+  before       (0,255,0) -> (0,255,0,0)
+  working tree (0,0,255) -> (0,0,255,0)
+  before       (0,0,255) -> (0,0,255,0)
+  working tree (255,255,0) -> (253,254,0,2)
+  before       (255,255,0) -> (255,255,0,0)
+  working tree (255,255,255) -> (0,78,145,255)
+  before       (255,255,255) -> (0,78,145,255)
+  working tree (128,128,128) -> (0,39,73,128)
+  before       (128,128,128) -> (0,40,73,128)
+working tree: single-channel inputs with W > 0 (levels 1..255, 1000..10000 K in steps of 50, 46155 per channel)
+  red   28050 inputs, largest W 3, K 1000..6450
+  green 0 inputs, largest W 0, K 0..0
+  blue  16830 inputs, largest W 1, K 6750..10000
+before: single-channel inputs with W > 0 (levels 1..255, 1000..10000 K in steps of 50, 46155 per channel)
+  red   0 inputs, largest W 0, K 0..0
+  green 0 inputs, largest W 0, K 0..0
+  blue  0 inputs, largest W 0, K 0..0
+2700 K: 195840 inputs with a zero channel; W > 0 for 130305 in the working tree (largest W 2, 2 sent as W only) and for 0 before; largest W difference over all colours 3
+3000 K: 195840 inputs with a zero channel; W > 0 for 130305 in the working tree (largest W 2, 2 sent as W only) and for 0 before; largest W difference over all colours 3
+4000 K: 195840 inputs with a zero channel; W > 0 for 130305 in the working tree (largest W 1, 1 sent as W only) and for 0 before; largest W difference over all colours 2
+5000 K: 195840 inputs with a zero channel; W > 0 for 130305 in the working tree (largest W 1, 1 sent as W only) and for 0 before; largest W difference over all colours 2
